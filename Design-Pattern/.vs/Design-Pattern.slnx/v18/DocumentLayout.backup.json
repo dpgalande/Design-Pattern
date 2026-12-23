@@ -1,12 +1,74 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{852D7AAC-9F20-4A5B-A903-E7F8A2167030}|FactoryDesignPattern\\FactoryDesignPattern.csproj|d:\\knowledge\\design pattern\\design-pattern\\design-pattern\\factorydesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{852D7AAC-9F20-4A5B-A903-E7F8A2167030}|FactoryDesignPattern\\FactoryDesignPattern.csproj|solutionrelative:factorydesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{852D7AAC-9F20-4A5B-A903-E7F8A2167030}|FactoryDesignPattern\\FactoryDesignPattern.csproj|d:\\knowledge\\design pattern\\design-pattern\\design-pattern\\factorydesignpattern\\factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{852D7AAC-9F20-4A5B-A903-E7F8A2167030}|FactoryDesignPattern\\FactoryDesignPattern.csproj|solutionrelative:factorydesignpattern\\factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{852D7AAC-9F20-4A5B-A903-E7F8A2167030}|FactoryDesignPattern\\FactoryDesignPattern.csproj|d:\\knowledge\\design pattern\\design-pattern\\design-pattern\\factorydesignpattern\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{852D7AAC-9F20-4A5B-A903-E7F8A2167030}|FactoryDesignPattern\\FactoryDesignPattern.csproj|solutionrelative:factorydesignpattern\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Factory.cs",
+              "DocumentMoniker": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\FactoryDesignPattern\\Factory.cs",
+              "RelativeDocumentMoniker": "FactoryDesignPattern\\Factory.cs",
+              "ToolTip": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\FactoryDesignPattern\\Factory.cs",
+              "RelativeToolTip": "FactoryDesignPattern\\Factory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:36:15.312Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentMethod.cs",
+              "DocumentMoniker": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\FactoryDesignPattern\\PaymentMethod.cs",
+              "RelativeDocumentMoniker": "FactoryDesignPattern\\PaymentMethod.cs",
+              "ToolTip": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\FactoryDesignPattern\\PaymentMethod.cs",
+              "RelativeToolTip": "FactoryDesignPattern\\PaymentMethod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:30:17.989Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\FactoryDesignPattern\\Program.cs",
+              "RelativeDocumentMoniker": "FactoryDesignPattern\\Program.cs",
+              "ToolTip": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\FactoryDesignPattern\\Program.cs",
+              "RelativeToolTip": "FactoryDesignPattern\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA0wCEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:21:55.385Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
