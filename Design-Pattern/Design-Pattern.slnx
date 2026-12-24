@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="AdapterDesignPattern/AdapterDesignPattern.csproj" Id="f844934f-03fc-4404-85ed-424a2aa22b6a" />
+  <Project Path="CommandDesignPattern/CommandDesignPattern.csproj" Id="0908ee08-92db-46bc-9189-29fc1c109ab9" />
   <Project Path="FactoryDesignPattern/FactoryDesignPattern.csproj" Id="852d7aac-9f20-4a5b-a903-e7f8a2167030" />
 </Solution>

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AdapterDesignPattern")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3a21a3abe100a2407ebc31016bb6ec74cea89960")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a2f5d935707c5e777c4dba2a955a74b6590154a")]
 [assembly: System.Reflection.AssemblyProductAttribute("AdapterDesignPattern")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AdapterDesignPattern")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
