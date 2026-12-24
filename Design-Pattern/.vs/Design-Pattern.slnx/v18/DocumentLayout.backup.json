@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{852D7AAC-9F20-4A5B-A903-E7F8A2167030}|FactoryDesignPattern\\FactoryDesignPattern.csproj|d:\\knowledge\\design pattern\\design-pattern\\design-pattern\\factorydesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{852D7AAC-9F20-4A5B-A903-E7F8A2167030}|FactoryDesignPattern\\FactoryDesignPattern.csproj|solutionrelative:factorydesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F844934F-03FC-4404-85ED-424A2AA22B6A}|AdapterDesignPattern\\AdapterDesignPattern.csproj|d:\\knowledge\\design pattern\\design-pattern\\design-pattern\\adapterdesignpattern\\httprepositoryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F844934F-03FC-4404-85ED-424A2AA22B6A}|AdapterDesignPattern\\AdapterDesignPattern.csproj|solutionrelative:adapterdesignpattern\\httprepositoryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{852D7AAC-9F20-4A5B-A903-E7F8A2167030}|FactoryDesignPattern\\FactoryDesignPattern.csproj|d:\\knowledge\\design pattern\\design-pattern\\design-pattern\\factorydesignpattern\\factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{852D7AAC-9F20-4A5B-A903-E7F8A2167030}|FactoryDesignPattern\\FactoryDesignPattern.csproj|solutionrelative:factorydesignpattern\\factory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F844934F-03FC-4404-85ED-424A2AA22B6A}|AdapterDesignPattern\\AdapterDesignPattern.csproj|d:\\knowledge\\design pattern\\design-pattern\\design-pattern\\adapterdesignpattern\\adapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F844934F-03FC-4404-85ED-424A2AA22B6A}|AdapterDesignPattern\\AdapterDesignPattern.csproj|solutionrelative:adapterdesignpattern\\adapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{852D7AAC-9F20-4A5B-A903-E7F8A2167030}|FactoryDesignPattern\\FactoryDesignPattern.csproj|d:\\knowledge\\design pattern\\design-pattern\\design-pattern\\factorydesignpattern\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{852D7AAC-9F20-4A5B-A903-E7F8A2167030}|FactoryDesignPattern\\FactoryDesignPattern.csproj|solutionrelative:factorydesignpattern\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F844934F-03FC-4404-85ED-424A2AA22B6A}|AdapterDesignPattern\\AdapterDesignPattern.csproj|d:\\knowledge\\design pattern\\design-pattern\\design-pattern\\adapterdesignpattern\\httpwebapiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F844934F-03FC-4404-85ED-424A2AA22B6A}|AdapterDesignPattern\\AdapterDesignPattern.csproj|solutionrelative:adapterdesignpattern\\httpwebapiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,43 +26,43 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Factory.cs",
-              "DocumentMoniker": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\FactoryDesignPattern\\Factory.cs",
-              "RelativeDocumentMoniker": "FactoryDesignPattern\\Factory.cs",
-              "ToolTip": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\FactoryDesignPattern\\Factory.cs",
-              "RelativeToolTip": "FactoryDesignPattern\\Factory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAArAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "HttpWebApiResponse.cs",
+              "DocumentMoniker": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\AdapterDesignPattern\\HttpWebApiResponse.cs",
+              "RelativeDocumentMoniker": "AdapterDesignPattern\\HttpWebApiResponse.cs",
+              "ToolTip": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\AdapterDesignPattern\\HttpWebApiResponse.cs",
+              "RelativeToolTip": "AdapterDesignPattern\\HttpWebApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T16:36:15.312Z",
+              "WhenOpened": "2026-12-24T11:02:08.838Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PaymentMethod.cs",
-              "DocumentMoniker": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\FactoryDesignPattern\\PaymentMethod.cs",
-              "RelativeDocumentMoniker": "FactoryDesignPattern\\PaymentMethod.cs",
-              "ToolTip": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\FactoryDesignPattern\\PaymentMethod.cs",
-              "RelativeToolTip": "FactoryDesignPattern\\PaymentMethod.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Adapter.cs",
+              "DocumentMoniker": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\AdapterDesignPattern\\Adapter.cs",
+              "RelativeDocumentMoniker": "AdapterDesignPattern\\Adapter.cs",
+              "ToolTip": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\AdapterDesignPattern\\Adapter.cs",
+              "RelativeToolTip": "AdapterDesignPattern\\Adapter.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCAAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T16:30:17.989Z",
+              "WhenOpened": "2026-12-24T10:58:20.592Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\FactoryDesignPattern\\Program.cs",
-              "RelativeDocumentMoniker": "FactoryDesignPattern\\Program.cs",
-              "ToolTip": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\FactoryDesignPattern\\Program.cs",
-              "RelativeToolTip": "FactoryDesignPattern\\Program.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAA0wCEAAAAiAAAAAAAAAA==",
+              "Title": "HttpRepositoryResponse.cs",
+              "DocumentMoniker": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\AdapterDesignPattern\\HttpRepositoryResponse.cs",
+              "RelativeDocumentMoniker": "AdapterDesignPattern\\HttpRepositoryResponse.cs",
+              "ToolTip": "D:\\Knowledge\\Design Pattern\\Design-Pattern\\Design-Pattern\\AdapterDesignPattern\\HttpRepositoryResponse.cs",
+              "RelativeToolTip": "AdapterDesignPattern\\HttpRepositoryResponse.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBsAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T16:21:55.385Z",
+              "WhenOpened": "2026-12-24T10:57:26.918Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
