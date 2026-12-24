@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FactoryDesignPattern")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a2f5d935707c5e777c4dba2a955a74b6590154a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b9821317740904766389a99ce933066199b819ab")]
 [assembly: System.Reflection.AssemblyProductAttribute("FactoryDesignPattern")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FactoryDesignPattern")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

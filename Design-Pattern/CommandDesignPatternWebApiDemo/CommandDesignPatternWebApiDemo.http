@@ -1,0 +1,6 @@
+@CommandDesignPatternWebApiDemo_HostAddress = http://localhost:5037
+
+GET {{CommandDesignPatternWebApiDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
