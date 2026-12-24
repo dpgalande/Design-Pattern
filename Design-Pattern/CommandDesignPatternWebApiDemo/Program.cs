@@ -9,26 +9,15 @@ var builder = WebApplication.CreateBuilder(args);
 // 1. DATABASE REGISTRATION
 // ======================================
 
-builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseSqlServer(
-        builder.Configuration.GetConnectionString(
-            "DefaultConnection")));
+builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 // ======================================
 // 2. COMMAND HANDLER REGISTRATION
 // ======================================
 
-builder.Services.AddScoped<
-    ICommandHandler<CreateEmployeeCommand, int>,
-    CreateEmployeeCommandHandler>();
-
-builder.Services.AddScoped<
-    ICommandHandler<UpdateEmployeeCommand, bool>,
-    UpdateEmployeeCommandHandler>();
-
-builder.Services.AddScoped<
-    ICommandHandler<DeleteEmployeeCommand, bool>,
-    DeleteEmployeeCommandHandler>();
+builder.Services.AddScoped<ICommandHandler<CreateEmployeeCommand, int>,CreateEmployeeCommandHandler>();
+builder.Services.AddScoped<ICommandHandler<UpdateEmployeeCommand, bool>,UpdateEmployeeCommandHandler>();
+builder.Services.AddScoped<ICommandHandler<DeleteEmployeeCommand, bool>, DeleteEmployeeCommandHandler>();
 
 // ======================================
 // 3. CONTROLLER REGISTRATION
@@ -53,13 +42,9 @@ var app = builder.Build();
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
-
     app.UseSwaggerUI(options =>
     {
-        options.SwaggerEndpoint(
-            "/swagger/v1/swagger.json",
-            "Command Pattern API V1");
-
+        options.SwaggerEndpoint("/swagger/v1/swagger.json","Command Pattern API V1");
         options.RoutePrefix = "swagger";
     });
 }

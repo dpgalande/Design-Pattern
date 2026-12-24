@@ -7,15 +7,12 @@ namespace CommandDesignPatternWebApiDemo.Handlers
     public class CreateEmployeeCommandHandler : ICommandHandler<CreateEmployeeCommand, int>
     {
         private readonly AppDbContext _context;
-
         public CreateEmployeeCommandHandler(AppDbContext context)
         {
             _context = context;
         }
 
-        public async Task<int> Handle(
-            CreateEmployeeCommand command,
-            CancellationToken cancellationToken = default)
+        public async Task<int> Handle(CreateEmployeeCommand command,CancellationToken cancellationToken = default)
         {
             var employee = new Employee
             {
@@ -25,11 +22,8 @@ namespace CommandDesignPatternWebApiDemo.Handlers
                 Department = command.Department
             };
 
-            await _context.Employees.AddAsync(
-                employee, cancellationToken);
-
+            await _context.Employees.AddAsync(employee, cancellationToken);
             await _context.SaveChangesAsync(cancellationToken);
-
             return employee.Id;
         }
     }

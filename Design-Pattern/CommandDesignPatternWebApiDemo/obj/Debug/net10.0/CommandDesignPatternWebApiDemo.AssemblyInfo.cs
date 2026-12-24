@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CommandDesignPatternWebApiDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b9821317740904766389a99ce933066199b819ab")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f6c2f2042ea5bb3e1fb39f0c1062a1bb5d1a8a93")]
 [assembly: System.Reflection.AssemblyProductAttribute("CommandDesignPatternWebApiDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CommandDesignPatternWebApiDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

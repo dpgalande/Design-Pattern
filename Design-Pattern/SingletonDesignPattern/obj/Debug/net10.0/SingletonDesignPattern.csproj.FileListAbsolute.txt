@@ -1,0 +1,17 @@
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\bin\Debug\net10.0\SingletonDesignPattern.exe
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\bin\Debug\net10.0\SingletonDesignPattern.deps.json
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\bin\Debug\net10.0\SingletonDesignPattern.runtimeconfig.json
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\bin\Debug\net10.0\SingletonDesignPattern.runtimeconfig.dev.json
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\bin\Debug\net10.0\SingletonDesignPattern.dll
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\bin\Debug\net10.0\SingletonDesignPattern.pdb
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\obj\Debug\net10.0\SingletonDesignPattern.GeneratedMSBuildEditorConfig.editorconfig
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\obj\Debug\net10.0\SingletonDesignPattern.AssemblyInfoInputs.cache
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\obj\Debug\net10.0\SingletonDesignPattern.AssemblyInfo.cs
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\obj\Debug\net10.0\SingletonDesignPattern.csproj.CoreCompileInputs.cache
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\obj\Debug\net10.0\SingletonDesignPattern.sourcelink.json
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\obj\Debug\net10.0\SingletonDesignPattern.dll
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\obj\Debug\net10.0\refint\SingletonDesignPattern.dll
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\obj\Debug\net10.0\SingletonDesignPattern.pdb
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\obj\Debug\net10.0\SingletonDesignPattern.genruntimeconfig.cache
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\obj\Debug\net10.0\ref\SingletonDesignPattern.dll
+D:\Knowledge\Design Pattern\Design-Pattern\Design-Pattern\SingletonDesignPattern\obj\Debug\net10.0\Singleto.FF603F47.Up2Date
